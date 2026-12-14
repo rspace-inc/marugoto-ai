@@ -298,7 +298,7 @@ body.show-result #result{display:block;}
 var tasks = [];
 var offers = [];
 var seq = 1;
-// 料金（2026-12-10 決定）。AI顧問（月1万円）だけの申込みは、この契約書のひな形の対象外
+// 料金（2026-12-10 決定・2026-12-14 改定）。AI顧問（月3万円）だけの申込みは、この契約書のひな形の対象外
 var PLANS = {
   busho:  {key:'busho',  name:'部署まるごと', monthly:150000, lump:1650000, meetText:'月2回', meetCount:'月2回', scope:'ひとつの部署の業務を、順番に構築する', extra:[], extraQ:''},
   kaisha: {key:'kaisha', name:'会社まるごと', monthly:300000, lump:3300000, meetText:'毎週', meetCount:'週1回', scope:'複数の部署の業務を、並行して構築する', extra:['乙の代表取締役が直接担当する','修正改善の依頼は優先して対応する','平日の相談には当日中に返信する','甲の社員向けの勉強会を月1回開く'], extraQ:'弊社の代表が直接担当し、修正のご依頼は優先して対応します。平日のご相談には当日中にお返事し、御社の社員の方向けの勉強会を毎月開きます。'}

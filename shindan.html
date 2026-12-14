@@ -257,7 +257,7 @@ body.show-result #result{display:block;}
     <div id="offers"></div>
     <button class="add-row" id="btn-add-offer">+ 空の提案行を追加</button>
     <div class="grid4" style="margin-top:16px;">
-      <div><label>プラン</label><select id="f-plan"><option value="busho">部署まるごと(月10万円)</option><option value="kaisha">会社まるごと(月20万円)</option></select></div>
+      <div><label>プラン</label><select id="f-plan"><option value="busho">部署まるごと(月15万円)</option><option value="kaisha">会社まるごと(月30万円)</option></select></div>
       <div><label>契約開始予定日</label><input id="f-start" type="date"></div>
       <div><label>人件費換算の時給(円)</label><input id="f-wage" type="number" value="1500"></div>
     </div>
@@ -300,8 +300,8 @@ var offers = [];
 var seq = 1;
 // 料金（2026-12-10 決定）。AI顧問（月1万円）だけの申込みは、この契約書のひな形の対象外
 var PLANS = {
-  busho:  {key:'busho',  name:'部署まるごと', monthly:100000, lump:1100000, meetText:'月2回', meetCount:'月2回', scope:'ひとつの部署の業務を、順番に構築する', extra:[], extraQ:''},
-  kaisha: {key:'kaisha', name:'会社まるごと', monthly:200000, lump:2200000, meetText:'毎週', meetCount:'週1回', scope:'複数の部署の業務を、並行して構築する', extra:['乙の代表取締役が直接担当する','修正改善の依頼は優先して対応する','平日の相談には当日中に返信する','甲の社員向けの勉強会を月1回開く'], extraQ:'弊社の代表が直接担当し、修正のご依頼は優先して対応します。平日のご相談には当日中にお返事し、御社の社員の方向けの勉強会を毎月開きます。'}
+  busho:  {key:'busho',  name:'部署まるごと', monthly:150000, lump:1650000, meetText:'月2回', meetCount:'月2回', scope:'ひとつの部署の業務を、順番に構築する', extra:[], extraQ:''},
+  kaisha: {key:'kaisha', name:'会社まるごと', monthly:300000, lump:3300000, meetText:'毎週', meetCount:'週1回', scope:'複数の部署の業務を、並行して構築する', extra:['乙の代表取締役が直接担当する','修正改善の依頼は優先して対応する','平日の相談には当日中に返信する','甲の社員向けの勉強会を月1回開く'], extraQ:'弊社の代表が直接担当し、修正のご依頼は優先して対応します。平日のご相談には当日中にお返事し、御社の社員の方向けの勉強会を毎月開きます。'}
 };
 var MONTHS = 12, MAINT = 10000;
 function curPlan(){ var el = document.getElementById('f-plan'); return PLANS[(el && el.value) || 'busho'] || PLANS.busho; }
